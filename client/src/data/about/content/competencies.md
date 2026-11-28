@@ -1,0 +1,12 @@
+- **Languages:** Python, SQL, C (GCC), C++ (GCC)
+- **Databases:** Postgres, Oracle
+- **Design Patterns:** Consumer-producer, State machines
+- Writing data pipelines
+- Parallel Programming
+- High Performance Computing
+- Performance optimization
+- Dissemination of complex concept
+- Unit testing
+- Numerical Methods
+- Finite Difference-, Finite Volume methods
+- Data analysis
