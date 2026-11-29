@@ -1,24 +1,30 @@
 import {type ArticleContent} from "@data/articlecontent"
+import Article from "@components/content/article"
+import Discretica from "@data/logbook/content/discretica.md?raw"
+import Cluster from "@data/logbook/content/cluster.md?raw"
+import DOD from "@data/logbook/content/DOD.md?raw"
+import Interfaces from "@data/logbook/content/intefaces.md?raw"
+import Solid from "@data/logbook/content/solid.md?raw"
 
 export const Thoughts  = {
 	Discretica : {
 		title: "The evolution of discretica",
-		content: <p>reflection tag</p>
+		content: <Article>{Discretica}</Article>
 	},
 	HomeSystem : {
 		title: "Why i turned my desktop into a compute cluster",
-		content: <p>Should have a "architecture tag" and experiment tag</p>
+		content: <Article>{Cluster}</Article>
 	},
 	DataOrientated: {
 		title: "Discovering Data Oritentated Design",
-		content: <p>should have a Software design/philsophy tag, leanring tag</p>
+		content: <Article>{DOD}</Article>
 	},
 	SOLID: {
 		title: "My interpretation of the SOLID principle",
-		content: <p>Software design tag, reflections tag</p>
+		content: <Article>{Solid}</Article>
 	},
 	Beyond : {
-		title: "Designing Interfaces for Software Consumers",
-		content: <p>Software design tag, reflection tag</p>
+		title: "Learning to Design Interfaces for Software Consumers",
+		content: <Article>{Interfaces}</Article>
 	},
 } as const satisfies Record<string, ArticleContent>;

@@ -8,7 +8,7 @@ export default function Logbook(){
 		<NavBar/>
 		<div className="container center">
 		<h1> Logbook </h1>
-		<p> Welcome to my logbook, the purpose of this page simply for me share experiments and learnings. Below you will find some articles that i found interesting enough to share. </p>
+		<p> Welcome to my logbook, the purpose of this page simply for me share experiments and learnings. Its not a blog or article as i am not through to teach </p>
 		{Object.values(Thoughts).map( ({title, content}) =>
 			<HighlightDetails name={title} key={title}>
 				{content}
