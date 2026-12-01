@@ -7,7 +7,7 @@ export default function About() {
 	return (
 	<>
 	<NavBar/>
-	<div className="center">
+	<div className="flex-row center">
 		{Object.values(Sections).map(({title, content}) =>
 			<AboutSection header={title} key={title}>
 				{content}
