@@ -7,7 +7,7 @@ export interface AboutSectionPro{
 
 export function AboutSection({header, children}:AboutSectionProb){
 	return (
-		<div className="container center flex col justify-start flex-row flex-align-center" style={{overflowWrap: "break-word"}}>
+		<div className="container about center flex col flex-align-center" style={{overflowWrap: "break-word"}}>
 			<div style={{width: '30%'}}> 
 				<h2 className="text-center">{header}</h2>
 			</div>
