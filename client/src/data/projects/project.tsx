@@ -112,3 +112,14 @@ export const projects = {
 	    ]
     }
 } as const satisfies Record<string, ProjectInfo>
+
+export const finished = [
+	projects.ArenaAllocator,
+	projects.TTStatsitics,
+	projects.PyPrototypes,
+	projects.Protofolio,
+] as const satisfies ProjectInfo[];
+
+export const wip = [
+	projects.HomeSystem,
+] as const satisfies ProjectInfo[];
