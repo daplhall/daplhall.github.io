@@ -16,7 +16,9 @@
     "react-dom": "^19.2.8",
     "react-markdown": "^10.1.0",
     "react-router": "^8.5.3",
+    "rehype-katex": "^1.2.0",
     "rehype-mathjax": "^7.1.0",
+    "remark-math": "^3.0.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
