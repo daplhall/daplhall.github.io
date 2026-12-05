@@ -16,7 +16,7 @@ export const Thoughts  = {
 		content: <Article>{Cluster}</Article>
 	},
 	DataOrientated: {
-		title: "Discovering Data Oritentated Design",
+		title: "How one paragraf demystifed object orientated programming",
 		content: <Article>{DOD}</Article>
 	},
 	SOLID: {
