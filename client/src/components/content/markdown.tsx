@@ -1,8 +1,8 @@
 import ReactMarkdown from "react-markdown";
 import type { MarkdownDump } from "@data/projects/markdown"
 import remarkMath from 'remark-math'
-import rehypeKatex from "rehype-katex";
-import "katex/dist/katex.min.css";
+import rehypeMathML from '@daiji256/rehype-mathml';
+
 
 type MarkdownProps = MarkdownDump;
 
@@ -12,7 +12,7 @@ export default function Markdown({ children }: MarkdownProps) {
 	console.log(JSON.stringify(children));
 	return <ReactMarkdown
 	  remarkPlugins={[remarkMath]}
-	  rehypePlugins={[rehypeKatex]}
+	  rehypePlugins={[rehypeMathML]}
 	>
 	  {children}
 	</ReactMarkdown>

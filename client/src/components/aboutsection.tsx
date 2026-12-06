@@ -1,6 +1,6 @@
 import { type ReactNode } from "react";
 
-export interface AboutSectionPro{
+export interface AboutSectionProb{
 	header: string;	
 	children: ReactNode;
 };

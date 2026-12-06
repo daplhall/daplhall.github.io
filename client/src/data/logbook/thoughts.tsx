@@ -1,10 +1,10 @@
 import {type ArticleContent} from "@data/articlecontent"
 import Article from "@components/content/article"
-import Discretica from "@data/logbook/content/discretica.md?raw"
-import Cluster from "@data/logbook/content/cluster.md?raw"
+//import Discretica from "@data/logbook/content/discretica.md?raw"
+//import Cluster from "@data/logbook/content/cluster.md?raw"
 import DOD from "@data/logbook/content/DOD.md?raw"
 import Interfaces from "@data/logbook/content/intefaces.md?raw"
-import Solid from "@data/logbook/content/solid.md?raw"
+//import Solid from "@data/logbook/content/solid.md?raw"
 
 export const Thoughts  = {
 	/*Discretica : {

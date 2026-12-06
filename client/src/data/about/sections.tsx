@@ -1,6 +1,6 @@
 import Markdown from "@components/content/markdown";
 import Me from "@data/about/content/me.md?raw";
-import OutsideWork from "@data/about/content/work.md?raw";
+//import OutsideWork from "@data/about/content/work.md?raw";
 import DevApproach from "@data/about/content/dev-apporach.md?raw";
 import {type ArticleContent} from "@data/articlecontent";
 
