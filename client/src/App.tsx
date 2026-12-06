@@ -1,6 +1,5 @@
 import { Routes, Route } from 'react-router';
 import Landing from '@pages/landing';
-import About from '@pages/about';
 import Logbook from '@pages/logbook';
 import '@style/style.css'
 
