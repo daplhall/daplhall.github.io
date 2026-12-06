@@ -4,7 +4,7 @@ export default function Navbar() {
             <nav className="navbar sticky">
                 <ul>
                     <li><a href="#/logbook">Logbook</a></li>
-                    <li><a href="#/">Overview</a></li>
+                    <li><a href="/">Overview</a></li>
                 </ul>
             </nav>
         </>
