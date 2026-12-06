@@ -8,7 +8,6 @@ function App() {
   return (
 	<Routes>
 		<Route path="/" element={<Landing />} />
-		<Route path="/about" element={<About />} />
 		<Route path="/logbook" element={<Logbook />} />
 	</Routes>
   )
