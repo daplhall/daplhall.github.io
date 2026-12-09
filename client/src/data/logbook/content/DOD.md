@@ -93,7 +93,7 @@ class PowerOf:
 pow4: int = PowerOf(4).calculate(2)
 print(f"y = {pow4}")
 ```
-**In C:**
+**In C that looks similar to python**
 ```C
 #include <stdio.h>
 #include <math.h>
@@ -122,6 +122,62 @@ int main (int argc, char *argv[]){
     return 0;
 }
 ```
+**More advanced C example**
+```C
+#include <math.h>
+#include <stdio.h>
+#include <stddef.h>
+#include <stdlib.h>
+
+typedef void MathObject;
+
+struct PowerOf {
+	int power;
+	const struct MathVTable *vtable;
+};
+
+struct MathVTable{
+	int (*calculate)(MathObject *self, int value);
+};
+
+int calc(MathObject* self, int x)
+{
+
+	struct PowerOf *this = (struct PowerOf*)(self);
+	return pow(x, this->power);
+}
+
+static const struct MathVTable vtable = {
+    .calculate = calc,
+};
+
+
+struct PowerOf * PowerOf_create(int power)
+{
+	struct PowerOf *self;
+	self = calloc(1, sizeof(struct PowerOf));
+	if (self == NULL)
+		return NULL;
+
+	*self =  (struct PowerOf){
+		.power = power,
+		.vtable = &vtable,
+	};
+	return self;
+}
+
+int main (int argc, char *argv[]){
+    struct PowerOf *pow4 = PowerOf_create(4);
+    if (pow4 == NULL)
+	    return 1;
+
+    int y = pow4->vtable->calculate(pow4, 2);
+    printf("y = %d", y);
+    free(pow4);
+    return 0;
+}
+```
+
 Here we achive we achieve essentially the same thing in both languages. In Python, self is passed implicitly when calling a method. In C, we have to pass the struct explicitly.
 
 And with this we can clearly see that OOP is in the end just a way of orgranizing ones code.
