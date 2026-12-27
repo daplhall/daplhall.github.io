@@ -10,7 +10,7 @@ If i had used the caluclator for this, i would have lost a lot of the way that i
 ## The dopamine driven haze of results
 The gospel of the thinking box is simple: effeciency leads to results. The meak man can create a house in an hour, the dopamine rushing through their body. I am the crazy person? I see this with dread, but how can it be dreadful for a meek man to produce a house? because of the loss of learning? But he did learn did he not? Did he not absorb the thinking of the thinking box?
 
-No he did not, for absorbtion is a snail. A slow moving creature leaving a trail of its journey, staining the surface from which it crawls with its mucus. However if the snail is just moved to its location the trail is broken. This means that one cannot grown when things go to fast, when thinks are driven by result, for in the end what skill did you develop, when thinks are over before you prescive them? 
+No he did not, for absorbtion is a snail. A slow moving creature leaving a trail of its journey, staining the surface from which it crawls with its mucus. However if the snail is just moved to its location the trail is broken. This means that one cannot grown when things go to fast, when things are driven by result, for in the end what skill did you develop, when things are over before you prescive them? 
 
 ## The hidden biases and its control over the mind
 > "Once men turned their thinking over to machines in the hope that this would set them free. But that only permeited other men with machines to ensalve them" 
