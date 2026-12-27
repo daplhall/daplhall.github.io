@@ -59,11 +59,23 @@
 			line-height: 1.2;
 			*/
 		}
+		h2 {
+			@apply text-xl font-semibold tracking-tight text-gray-900;
+		}
 		ul {
 			@apply list-disc list-outside pl-5 space-y-1 mb-4 
 		}
 		p {
 			@apply mb-4;
+		}
+		blockquote {
+			  border-left: 4px solid #6366f1;
+			  background: #f3f4f6;
+			  padding: 12px 16px;
+			  margin: 16px 0;
+			  border-radius: 0 8px 8px 0;
+			  color: #4b5563;
+			  font-style: italic;
 		}
 	}
 	.icon-links {

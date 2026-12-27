@@ -93,36 +93,7 @@ class PowerOf:
 pow4: int = PowerOf(4).calculate(2)
 print(f"y = {pow4}")
 ```
-**In C that looks similar to python**
-```C
-#include <stdio.h>
-#include <math.h>
-struct PowerOf {
-    int power;
-    int (*calculate)(struct PowerOf, int x);
-};
-
-int calc(struct PowerOf self, int x)
-{
-    return pow(x, self.power);
-}
-
-struct PowerOf PowerOf_create(int power)
-{
-    return (struct PowerOf){
-        .power = power,
-        .calculate = calc,
-    };
-}
-
-int main (int argc, char *argv[]){
-    struct PowerOf pow4 = PowerOf_create(4);
-    int y = pow4.calculate(pow4, 2);
-    printf("y = %d", y);
-    return 0;
-}
-```
-**More advanced C example**
+**C Example**
 ```C
 #include <math.h>
 #include <stdio.h>
@@ -133,7 +104,7 @@ typedef void MathObject;
 
 struct PowerOf {
 	int power;
-	const struct MathVTable *vtable;
+	const struct MathVTable vtable;
 };
 
 struct MathVTable{
@@ -152,7 +123,7 @@ static const struct MathVTable vtable = {
 };
 
 
-struct PowerOf * PowerOf_create(int power)
+struct MathVTable * PowerOf_create(int power)
 {
 	struct PowerOf *self;
 	self = calloc(1, sizeof(struct PowerOf));

@@ -4,6 +4,7 @@ import Article from "@components/content/article"
 //import Cluster from "@data/logbook/content/cluster.md?raw"
 import DOD from "@data/logbook/content/DOD.md?raw"
 import Interfaces from "@data/logbook/content/intefaces.md?raw"
+import AI from "@data/logbook/content/ai.md?raw"
 //import Solid from "@data/logbook/content/solid.md?raw"
 
 export const Thoughts  = {
@@ -15,6 +16,10 @@ export const Thoughts  = {
 		title: "Why i turned my desktop into a compute cluster",
 		content: <Article>{Cluster}</Article>
 	},*/
+	Ai : {
+		title: "AI",
+		content: <Article>{AI}</Article>
+	},
 	DataOrientated: {
 		title: "How one paragraf demystifed object orientated programming",
 		content: <Article>{DOD}</Article>
