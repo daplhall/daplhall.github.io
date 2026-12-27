@@ -15,7 +15,7 @@ No he did not, for absorbtion is a snail. A slow moving creature leaving a trail
 ## The hidden biases and its control over the mind
 > "Once men turned their thinking over to machines in the hope that this would set them free. But that only permeited other men with machines to ensalve them" 
 > 
-> - Frank Herbert, Dune.
+> Frank Herbert, Dune.
 
 The thinking box is full of secrets, small but impactful, like the little white lie you tell everyone. The box is owned and its services sold, but whose thoughts are the box filled with?
  
