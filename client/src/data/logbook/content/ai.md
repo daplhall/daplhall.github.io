@@ -19,7 +19,7 @@ No he did not, for absorbtion is a snail. A slow moving creature leaving a trail
 
 The thinking box is full of secrets, small but impactful, like the little white lie you tell everyone. The box is owned and its services sold, but whose thoughts are the box filled with?
  
-This question crawls in the back of my mind, i finally understand conspiricy theorists, the concept of an unknown truth, that no ones sees or aknowledges. When we consider the thinking box of the from the everything app, we see conformation upon the crazy idea that the thinking box is not a free thinker, its a slave to the ideollgy of its creator, and thus my consuming its nectar of knowledge you too become a slave to the same ideollogy.
+This question crawls in the back of my mind, the concept of an unknown truth, that no ones sees or aknowledges. When we consider the thinking box of the from the everything app, we see conformation upon the crazy idea that the thinking box is not a free thinker, its a slave to the ideollgy of its creator, and thus my consuming its nectar of knowledge you too become a slave to the same ideollogy.
 
 ---
 _The spellings mistakes of this post are left intentionally incase it wasn't obvious_
